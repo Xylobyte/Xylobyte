@@ -12,4 +12,6 @@ Don't hesitate to contact me
 
 Have fun!
 
-<a href="https://app.daily.dev/xylobyte"><img src="https://api.daily.dev/devcards/v2/0jzaEizgtr00NAtaXbMUJ.png?type=wide&r=pid" width="500" alt="Nantsa Montillet's Dev Card"/></a>
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Xylobyte&hide_title=true&show_icons=true&theme=great-gatsby)](https://github-stats-extended.vercel.app/api?username=Xylobyte&hide_title=true&show_icons=true&theme=great-gatsby)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Xylobyte&layout=compact&hide_title=true&langs_count=6&theme=great-gatsby)](https://github-stats-extended.vercel.app/api/top-langs?username=Xylobyte&layout=compact&hide_title=true&langs_count=6&theme=great-gatsby)
